@@ -27,7 +27,7 @@ import gradio as gr
 def extract_entities(text):
     results = ner(text)
 
-    output = []
+    output = [] 
     for entity in results:
         output.append(
             f"{entity['word']} - {entity['entity_group']}"
